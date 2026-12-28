@@ -1,0 +1,47 @@
+name: Le mod ne marche plus après une mise à jour / Broken by a game update
+description: Stormworks a changé de version et le mod ne marche plus. / Stormworks was updated and the mod stopped working.
+title: "[Mise à jour du jeu] "
+labels: ["incompatible"]
+body:
+  - type: input
+    id: jeu
+    attributes:
+      label: Version de Stormworks / Stormworks version
+      description: Écrite dans le menu principal du jeu. / Shown in the game's main menu.
+      placeholder: v1.15.33
+    validations:
+      required: true
+  - type: input
+    id: mod
+    attributes:
+      label: Version du mod / Mod version
+      description: En première ligne de swvr_hook.log. / First line of swvr_hook.log.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: effet
+    attributes:
+      label: Que se passe-t-il ? / What happens?
+      multiple: true
+      options:
+        - Le jeu se ferme / The game crashes
+        - Rien dans le casque / Nothing in the headset
+        - L'image est fausse / The picture is wrong
+        - Les mains ne saisissent plus / Hands cannot grab
+        - Marche, sauts ou échelles / Walking, jumping or ladders
+        - Volant, manche ou barre / Wheel, stick or helm
+        - Autre / Other
+    validations:
+      required: true
+  - type: textarea
+    id: journal
+    attributes:
+      label: Journal / Log
+      description: Glissez ici le fichier swvr_hook.log, à côté du mod. / Drop swvr_hook.log here, it sits next to the mod.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Autre chose à dire ? / Anything else?
