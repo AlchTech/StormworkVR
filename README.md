@@ -65,9 +65,9 @@ Tried with a Meta Quest 3S over Steam Link and a laptop GeForce RTX 5060. Other 
 
 **Close any game protected by an anti-cheat** before you start the mod.
 
-## Stormworks was updated and the mod stopped working?
+## Stormworks was updated?
 
-That is expected, and it is exactly what I want to hear about. [Tell me with this form](../../issues/new?template=incompatible.yml) and I will update the mod.
+Keep playing in VR: the mod is not tied to a version of the game and never refuses one. If an update breaks something, [tell me with this form](../../issues/new?template=incompatible.yml) and I will update the mod. Last version checked: v1.15.33.
 
 The first line of `swvr_hook.log`, next to the mod, gives the version of the mod and of the game. Please attach that file: it nearly always shows what changed.
 
