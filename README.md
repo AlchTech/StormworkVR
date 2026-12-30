@@ -1,59 +1,88 @@
-![StormworkVR](images/banniere.png)
+<p align="center"><img src="images/banner.jpg" alt="StormworkVR: a rescuer wearing a VR headset steers a boat through a storm" width="100%"></p>
+
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
 # StormworkVR
 
-**Prenez la barre pour de bon.** StormworkVR est un mod VR gratuit pour *Stormworks: Build and Rescue* : vous montez à bord, vous tournez la clé, vous saisissez la barre, avec vos mains.
+**Take the helm with your own hands.** StormworkVR is a free VR mod for *Stormworks: Build and Rescue*. Climb aboard, turn the key, grab the wheel and head out into the storm. The goal: never reach for the keyboard or the mouse.
 
-> **Préversion : aucun fichier n'est encore à télécharger.** Cette page se prépare. | [English](README.en.md)
+> **[Download version 1.0](../../releases/latest)**, free, for Windows and SteamVR. This is the first public version: if something goes wrong, use the forms below.
 
-![Aux commandes d'un hélicoptère, une main sur le manche](images/helicoptere.jpg)
+![Flying a helicopter over the coast, one hand on the stick, your own arms and legs in view](images/helicoptere.jpg)
 
-## Ce que l'on fait avec ses mains
+## What your hands can do
 
-| | |
+| Action | What you can take hold of |
 |---|---|
-| **Conduire** | barre de bateau, volant, guidon, manche d'avion ou d'hélicoptère, poignées, siège spatial |
-| **Actionner** | boutons, clé, manette des gaz, pavé numérique, manivelle, pompe, vanne |
-| **Se déplacer** | échelles, nage, monter à bord depuis l'eau, se hisser, portes et trappes |
-| **Porter** | lampe, radio, outils : un objet à chaque hanche, le reste dans un sac à dos |
+| **Drive and fly** | boat helm, steering wheel, handlebars, plane and helicopter sticks, control handles, space seat. In a cockpit, your right thumb works the throttle and the pedals while you look around with your head |
+| **Operate** | buttons, key, throttle lever, keypad, crank, hand pump, valve |
+| **Get around** | climb ladders, swim and dive, haul yourself aboard from the water, open doors and hatches |
+| **Carry** | flashlight, radio, tools: one item in each hip holster, the rest in the compartments of a backpack you hold open, passed from hand to hand as you like |
+| **Use** | binoculars you raise to your eyes, a remote control held flat, weapons you aim through their sights or red dot and reload by hand; a ring shows where each item goes back |
 
-- **Votre corps est là** : buste, bras, jambes et mains sont ceux de votre personnage, et suivent vos gestes. Un réglage permet de ne garder que des gants.
-- **Les mains ont du poids** : elles s'arrêtent contre les murs, se referment sur ce qu'elles tiennent et vibrent au toucher.
-- **Vos touches sont respectées** : si vous avez changé les commandes dans Stormworks, le mod envoie les vôtres.
-- **Vos parties restent intactes** : aucun fichier du jeu n'est modifié. Le mod se charge en mémoire et disparaît quand le jeu se ferme.
+## What it feels like
 
-| À la barre | Au volant |
+- **You have a body.** A normal adult's body, in your character's colours, that follows your moves, with a belt and a backpack that really hang on it. Prefer plain gloves? One setting is enough.
+- **Your hands have weight.** Walls stop them, they close around what they hold, and the controllers let you feel the contact.
+- **The cockpit leans, not your stomach.** Bank a helicopter and the cabin stays put around you while the horizon tilts outside.
+- **Water pushes back.** A flat palm drives you forward, an edge slices through. You glide, you dive, and you feel the current in your hands.
+- **Everything is on your forearm.** Map, game menus, keyboard and settings sit on a tablet strapped to your left arm. Nothing floats in front of you unless you ask for it.
+- **You can build in VR.** The workbench opens in a large, sharp window: point to place a part, use the thumbsticks to fly around your build, turn parts, undo, copy, erase.
+- **VR or screen, whenever you like.** Press Ctrl+Tab to switch either way.
+- **Your key bindings are respected.** If you changed the controls in Stormworks, the mod sends yours.
+- **Your game stays untouched.** No game file is changed. The mod loads in memory and is gone when the game closes.
+
+| At the helm | On your forearm | In your hands |
+|---|---|---|
+| ![A boat helm held with both hands](images/barre.jpg) | ![The tablet strapped to the left forearm, a finger about to touch it](images/tablette.jpg) | ![A remote control held flat with both hands above a workbench](images/objets.jpg) |
+
+## Where the mod stands
+
+| State | Features |
 |---|---|
-| ![La barre d'un bateau, prise à la main](images/barre.jpg) | ![Un volant tenu à la main](images/volant.jpg) |
+| Tried in a real headset | walking, jumping, swimming, ladders, climbing out of the water, wheel doors, key, boat helm, steering wheel, visible body, forearm tablet and menus, passing an item from hand to hand, binoculars, weapons, driving and flying with the thumbsticks, the sharper image shaped to your headset |
+| New in version 1.0, seen in the game with a simulated headset | building at the workbench, English menus |
+| Also seen with a simulated headset, not worn yet | flying with a hand on the stick, handlebars, space seat, reloading a weapon, crank, pump, valve, sliding door |
+| Still to do | higher frame rate, trying multiplayer |
 
-## Où en est le mod
+## Install
 
-| État | Fonctions |
-|---|---|
-| Essayé au casque | marche, sauts, échelles, sortie de l'eau, portes à roue, clé, barre de bateau, menus |
-| Vu dans le jeu avec un casque simulé, pas encore au casque | corps et mains du personnage, volant, guidon, manches, siège spatial, manivelle, pompe, vanne, porte coulissante |
-| À faire | installation simple, multijoueur bloqué, plus d'images par seconde |
+1. Download `StormworkVR-1.0.0.zip` from the [latest release](../../releases/latest) and extract the whole folder anywhere you like.
+2. Open SteamVR, then start `StormworkVR.exe`. It launches Stormworks through Steam and loads the mod.
+3. Put on your headset. Press Ctrl+Tab to switch between VR and the screen.
 
-## Ce qu'il faut
+Windows or your antivirus may warn you: the program is not signed, and it loads a module into the game. Only download it from this page. To remove the mod, delete its folder.
 
-- *Stormworks: Build and Rescue* sur Steam, Windows 64 bits
-- SteamVR et un casque compatible avec deux manettes
-- Une carte graphique solide : le jeu est dessiné deux fois, une par œil
+## What you need
 
-Essayé avec un Meta Quest 3S par Steam Link et une GeForce RTX 5060 portable. Les autres casques n'ont pas été vérifiés. Le menu du mod est en français.
+- *Stormworks: Build and Rescue* on Steam, 64-bit Windows
+- SteamVR and a compatible headset with two controllers
+- A strong graphics card: the game is drawn twice, once per eye
 
-**En solo seulement.** Fermez tout jeu protégé par un anti-triche avant de lancer le mod.
+Tried with a Meta Quest 3S over Steam Link and a laptop GeForce RTX 5060. Other headsets have not been checked. The mod speaks English and French.
 
-## Stormworks a été mis à jour et le mod ne marche plus ?
+**Multiplayer has not been tested.** On someone else's server, ask the host first.
 
-C'est normal, et c'est justement ce que je veux savoir. [Dites-le-moi avec ce formulaire](../../issues/new?template=incompatible.yml) : je mets le mod à jour directement.
+**Close any game protected by an anti-cheat** before you start the mod.
 
-Le fichier `swvr_hook.log`, à côté du mod, donne en première ligne la version du mod et celle du jeu. Joignez-le, il dit presque toujours ce qui a changé.
+## Stormworks was updated and the mod stopped working?
 
-Un autre souci ? [Signaler un défaut](../../issues/new?template=defaut.yml).
+That is expected, and it is exactly what I want to hear about. [Tell me with this form](../../issues/new?template=incompatible.yml) and I will update the mod.
 
-## Droits
+The first line of `swvr_hook.log`, next to the mod, gives the version of the mod and of the game. Please attach that file: it nearly always shows what changed.
 
-© 2026 Jérémy Salettes-Wozniak. Tous droits réservés, voir la [licence](LICENSE). Le mod est gratuit et complet pour tous.
+Something else wrong? [Report a problem](../../issues/new?template=defaut.yml).
 
-Projet indépendant, ni affilié à Geometa ni approuvé par Geometa. *Stormworks: Build and Rescue* est une marque de son propriétaire. Images prises dans le jeu. Modèle de main : [WebXR Input Profiles](https://github.com/immersive-web/webxr-input-profiles), licence MIT.
+## Support the creator
+
+The mod is free and complete for everyone. A donation rewards its author's work: it is optional and unlocks nothing.
+
+[PayPal](https://www.paypal.com/donate/?hosted_button_id=LCNUQKQAJL5VS) · [Patreon](https://www.patreon.com/harmonyfidelis)
+
+Donations go to the author of the mod, not to Geometa, which is not affiliated with this project.
+
+## Rights
+
+© 2026 Jérémy Salettes-Wozniak. All rights reserved, see the [license](LICENSE).
+
+Independent project, neither affiliated with nor approved by Geometa. *Stormworks: Build and Rescue* is a trademark of its owner. The banner and the logo are illustrations made with an AI image generator; the other pictures were taken in the game; the boat was built by Peter Morin. Hand model: [WebXR Input Profiles](https://github.com/immersive-web/webxr-input-profiles), MIT license.

@@ -1,15 +1,37 @@
 StormworkVR
 Copyright (c) 2026 Jérémy Salettes-Wozniak. Tous droits réservés.
+Auteur et titulaire des droits : Jérémy Salettes-Wozniak.
 
-1. Usage personnel. Vous pouvez télécharger, compiler, utiliser et modifier
+1. Propriété. Ce mod, son code, ses images, ses textes et sa documentation
+   appartiennent à leur auteur. Cette licence ne cède aucun droit : elle donne
+   seulement les permissions écrites ci-dessous.
+2. Usage personnel. Vous pouvez télécharger, compiler, utiliser et modifier
    ce mod pour votre usage personnel et non commercial.
-2. Pas de redistribution. Vous ne pouvez pas publier, partager, vendre ni
-   redistribuer ce mod, modifié ou non, sans accord écrit de l'auteur.
-3. Propositions d'amélioration. Vous pouvez proposer vos modifications à
+3. Pas de redistribution. Vous ne pouvez pas publier, partager, louer, vendre
+   ni redistribuer ce mod, modifié ou non, en tout ou en partie, ni l'intégrer
+   à un autre produit, sans accord écrit de l'auteur.
+4. Nom de l'auteur. Toute copie garde cette licence et le nom de l'auteur, dans
+   les fichiers comme dans le programme.
+5. Propositions d'amélioration. Vous pouvez proposer vos modifications à
    l'auteur. En les envoyant, vous garantissez en avoir le droit et vous
    autorisez l'auteur à les intégrer, modifier et distribuer, gratuitement et
    sans limite de durée, y compris sous une autre licence.
-4. Aucune garantie. Le mod est fourni tel quel, à vos risques.
+6. Cession et usage commercial. Ils demandent un contrat écrit et signé par
+   l'auteur, qui énumère les droits concernés. Un silence, un message ou un don
+   ne vaut pas accord.
+7. Fin. Ne pas respecter cette licence met fin aux permissions qu'elle donne.
+8. Aucune garantie. Le mod est fourni tel quel, à vos risques.
 
 Les fichiers de third_party/ gardent leur propre licence.
-Ce mod n'est ni affilié à Geometa ni approuvé par Geometa.
+Ce mod n'est ni affilié à Geometa ni approuvé par Geometa. Stormworks et ses
+fichiers appartiennent à Geometa ; ce mod n'en contient aucun.
+
+--------------------------------------------------------------------------------
+English summary (the French text above prevails)
+Copyright (c) 2026 Jérémy Salettes-Wozniak, sole author and owner. All rights
+reserved. You may download, build, use and modify this mod for personal,
+non-commercial use. You may not publish, share, sell, bundle or redistribute it,
+modified or not, without the author's written permission. Keep this licence and
+the author's name. Any transfer of rights or commercial use requires a written
+contract signed by the author. No warranty. Not affiliated with, nor endorsed
+by, Geometa.
