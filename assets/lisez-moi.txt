@@ -1,0 +1,48 @@
+StormworkVR 1.0.0 - unofficial VR mod for Stormworks: Build and Rescue
+Copyright (c) 2026 Jérémy Salettes-Wozniak. All rights reserved. See LICENSE.txt.
+
+
+ENGLISH
+
+Install
+1. Extract the whole StormworkVR folder anywhere you like, for example on your desktop. Do not run it from inside the ZIP.
+2. Double-click StormworkVR.exe. It starts Stormworks through Steam and loads the mod.
+3. Put on your headset and open SteamVR. VR starts by itself.
+
+Switch between VR and screen
+- Keyboard, both ways: Ctrl+Tab.
+- In the headset: press both thumbsticks for one second to leave VR.
+
+Everything else is on the tablet on your left forearm: settings, help, map, game menu. Hold Y to open it in front of you.
+
+Multiplayer has not been tested. On someone else's server, ask the host first.
+
+Good to know
+- No game file is changed. The mod is active only when you start the game with StormworkVR.exe.
+- Close any game protected by anti-cheat before you start.
+- Windows or your antivirus may warn you: the program is not signed, and it loads a module into the game. Only download it from the author's page.
+
+Remove: delete the StormworkVR folder, and the desktop shortcut if you made one.
+
+
+FRANCAIS
+
+Installer
+1. Extrayez tout le dossier StormworkVR où vous voulez, par exemple sur le bureau. Ne le lancez pas depuis le ZIP.
+2. Double-cliquez sur StormworkVR.exe. Il lance Stormworks par Steam et charge le mod.
+3. Mettez le casque et ouvrez SteamVR. La VR s'active toute seule.
+
+Passer de la VR à l'écran
+- Au clavier, dans les deux sens : Ctrl+Tab.
+- Dans le casque : enfoncer les deux sticks une seconde pour quitter la VR.
+
+Tout le reste est sur la tablette de votre avant-bras gauche : réglages, aide, carte, menu du jeu. Tenez Y pour l'ouvrir devant vous.
+
+Le multijoueur n'a pas été essayé. Sur le serveur d'un autre, demandez-lui d'abord.
+
+Bon à savoir
+- Aucun fichier du jeu n'est modifié. Le mod n'agit que si vous lancez le jeu avec StormworkVR.exe.
+- Fermez tout jeu protégé par un anti-triche avant de commencer.
+- Windows ou votre antivirus peut vous avertir : le programme n'est pas signé, et il charge un module dans le jeu. Ne le prenez que sur la page de l'auteur.
+
+Retirer : supprimez le dossier StormworkVR, et le raccourci du bureau si vous l'avez créé.

@@ -1,0 +1,23 @@
+// Proprietes du fichier, visibles dans Windows : nom, version et auteur. La version vient de CMakeLists.txt.
+#pragma code_page(65001)
+1 VERSIONINFO
+FILEVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+PRODUCTVERSION @PROJECT_VERSION_MAJOR@,@PROJECT_VERSION_MINOR@,@PROJECT_VERSION_PATCH@,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040C04B0"
+    BEGIN
+      VALUE "CompanyName", "Jérémy Salettes-Wozniak"
+      VALUE "FileDescription", "StormworkVR, mod VR non officiel pour Stormworks"
+      VALUE "FileVersion", "@PROJECT_VERSION@"
+      VALUE "LegalCopyright", "© 2026 Jérémy Salettes-Wozniak. Tous droits réservés."
+      VALUE "ProductName", "StormworkVR"
+      VALUE "ProductVersion", "@PROJECT_VERSION@"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x040C, 1200
+  END
+END

@@ -73,6 +73,19 @@ The first line of `swvr_hook.log`, next to the mod, gives the version of the mod
 
 Something else wrong? [Report a problem](../../issues/new?template=defaut.yml).
 
+## Read or build the code
+
+The source code of the released version is in this repository, so that anyone can check what the program does. The comments are in French. It stays under the [license](LICENSE): you may read it, build it and change it for yourself, not redistribute it.
+
+To build it on Windows, with Visual Studio 2022 or later and its C++ and CMake tools:
+
+```
+cmake -S . -B build -A x64
+cmake --build build --config Release
+```
+
+You get `StormworkVR.exe` and `swvr_hook.dll` in `build/Release`.
+
 ## Support the creator
 
 The mod is free and complete for everyone. A donation rewards its author's work: it is optional and unlocks nothing.

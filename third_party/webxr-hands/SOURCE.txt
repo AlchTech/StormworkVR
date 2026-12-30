@@ -1,0 +1,1 @@
+Modele "generic-hand" de https://github.com/immersive-web/webxr-input-profiles (@webxr-input-profiles/assets 1.0.20), licence MIT.
